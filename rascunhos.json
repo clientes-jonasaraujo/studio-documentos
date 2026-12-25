@@ -598,7 +598,7 @@
         },
         "fotos": {
           "hero": {
-            "src": "",
+            "src": "assets/exemplo-espaco2.svg",
             "foco": {
               "x": 50,
               "y": 20
@@ -737,10 +737,10 @@
           "ultimaPublicacao": null
         },
         "criadoEm": "2026-12-25T19:21:23.379Z",
-        "atualizadoEm": "2026-12-25T19:21:23.379Z",
+        "atualizadoEm": "2026-12-25T19:21:31.877Z",
         "demonstracao": "modelo"
       },
-      "atualizadoEm": "2026-12-25T19:21:23.379Z"
+      "atualizadoEm": "2026-12-25T19:21:31.877Z"
     }
   }
 }
