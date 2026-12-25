@@ -765,7 +765,7 @@
           "pacote": "so-pagina"
         },
         "abertura": {
-          "rotulo": "Ola",
+          "rotulo": "",
           "titulo": "adaisjdas\nasdjasi",
           "abordagem": "",
           "publicos": [
@@ -978,10 +978,10 @@
           "ultimaPublicacao": null
         },
         "criadoEm": "2026-12-25T20:38:43.445Z",
-        "atualizadoEm": "2026-12-25T20:43:37.451Z",
+        "atualizadoEm": "2026-12-25T20:43:40.107Z",
         "demonstracao": "modelo"
       },
-      "atualizadoEm": "2026-12-25T20:43:37.451Z"
+      "atualizadoEm": "2026-12-25T20:43:40.107Z"
     }
   }
 }
