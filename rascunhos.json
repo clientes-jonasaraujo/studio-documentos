@@ -613,8 +613,11 @@
               "x": 50,
               "y": 20
             },
-            "focoMobile": null,
-            "zoom": 1,
+            "focoMobile": {
+              "x": 57.15340735015597,
+              "y": 7.7616351938502675
+            },
+            "zoom": 1.28,
             "pb": false
           },
           "espaco1": {
@@ -737,10 +740,10 @@
           "ultimaPublicacao": null
         },
         "criadoEm": "2026-12-25T19:21:23.379Z",
-        "atualizadoEm": "2026-12-25T19:22:29.944Z",
+        "atualizadoEm": "2026-12-25T19:22:57.804Z",
         "demonstracao": "modelo"
       },
-      "atualizadoEm": "2026-12-25T19:22:29.944Z"
+      "atualizadoEm": "2026-12-25T19:22:57.804Z"
     }
   }
 }
