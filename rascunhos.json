@@ -601,14 +601,14 @@
             "src": "assets/exemplo-espaco2.svg",
             "foco": {
               "x": 50,
-              "y": 57.77624881628788
+              "y": 20
             },
             "focoMobile": null,
             "zoom": 1,
             "pb": false
           },
           "sobre": {
-            "src": "",
+            "src": "https://raizacardoso.com.br/fotos/raiza-retrato-2.jpg",
             "foco": {
               "x": 50,
               "y": 20
@@ -737,10 +737,10 @@
           "ultimaPublicacao": null
         },
         "criadoEm": "2026-12-25T19:21:23.379Z",
-        "atualizadoEm": "2026-12-25T19:21:49.530Z",
+        "atualizadoEm": "2026-12-25T19:22:29.944Z",
         "demonstracao": "modelo"
       },
-      "atualizadoEm": "2026-12-25T19:21:49.530Z"
+      "atualizadoEm": "2026-12-25T19:22:29.944Z"
     }
   }
 }
