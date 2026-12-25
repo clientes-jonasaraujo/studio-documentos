@@ -765,7 +765,7 @@
           "pacote": "so-pagina"
         },
         "abertura": {
-          "rotulo": "",
+          "rotulo": "Ola",
           "titulo": "",
           "abordagem": "",
           "publicos": [
@@ -978,10 +978,10 @@
           "ultimaPublicacao": null
         },
         "criadoEm": "2026-12-25T20:38:43.445Z",
-        "atualizadoEm": "2026-12-25T20:38:43.445Z",
+        "atualizadoEm": "2026-12-25T20:39:53.646Z",
         "demonstracao": "modelo"
       },
-      "atualizadoEm": "2026-12-25T20:38:43.445Z"
+      "atualizadoEm": "2026-12-25T20:39:53.646Z"
     }
   }
 }
