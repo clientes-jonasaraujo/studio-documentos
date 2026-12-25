@@ -503,6 +503,244 @@
         "atualizadoEm": "2026-12-24T20:04:06-03:00"
       },
       "atualizadoEm": "2026-12-24T20:04:06-03:00"
+    },
+    "modelo-demo-5": {
+      "rascunho": {
+        "versaoEstado": 1,
+        "id": "modelo-demo-5",
+        "modelo": 5,
+        "ficha": {
+          "nomeCompleto": "Helena Prado",
+          "nomeProfissional": "Helena Prado",
+          "crp": "",
+          "genero": "a",
+          "profissao": "Psicóloga",
+          "whatsapp": "",
+          "email": "",
+          "modalidade": "ambos",
+          "cidade": "",
+          "endereco": "",
+          "dominio": "",
+          "pacote": "so-pagina"
+        },
+        "abertura": {
+          "rotulo": "",
+          "titulo": "",
+          "abordagem": "",
+          "publicos": [
+            "adultos"
+          ],
+          "publicosLivres": [],
+          "valor": "",
+          "duracao": 50,
+          "pacotes": "",
+          "botaoHero": "Fale comigo"
+        },
+        "paraQuem": {
+          "tituloSecao": "Para quem é",
+          "intro": "",
+          "cartoes": [
+            {
+              "frase": "",
+              "titulo": "",
+              "texto": ""
+            },
+            {
+              "frase": "",
+              "titulo": "",
+              "texto": ""
+            },
+            {
+              "frase": "",
+              "titulo": "",
+              "texto": ""
+            }
+          ],
+          "disposicao": "grade"
+        },
+        "citacao": {
+          "frase": "",
+          "autoria": ""
+        },
+        "comoFunciona": {
+          "tituloSecao": "Como funciona",
+          "passos": [
+            {
+              "titulo": "",
+              "texto": ""
+            },
+            {
+              "titulo": "",
+              "texto": ""
+            },
+            {
+              "titulo": "",
+              "texto": ""
+            }
+          ],
+          "botaoMeio": "Tirar uma dúvida pelo WhatsApp"
+        },
+        "espaco": {
+          "titulo": "O espaço",
+          "texto": "",
+          "enderecoLinha": ""
+        },
+        "sobre": {
+          "titulo": "Sobre",
+          "texto": ""
+        },
+        "faq": [],
+        "faqTitulo": "Perguntas frequentes",
+        "convite": {
+          "titulo": "Um convite à conversa",
+          "texto": "",
+          "botaoFinal": "Agendar uma primeira conversa"
+        },
+        "fotos": {
+          "hero": {
+            "src": "",
+            "foco": {
+              "x": 50,
+              "y": 20
+            },
+            "focoMobile": null,
+            "zoom": 1,
+            "pb": false
+          },
+          "sobre": {
+            "src": "",
+            "foco": {
+              "x": 50,
+              "y": 20
+            },
+            "focoMobile": null,
+            "zoom": 1,
+            "pb": false
+          },
+          "espaco1": {
+            "src": "",
+            "foco": {
+              "x": 50,
+              "y": 20
+            },
+            "focoMobile": null,
+            "zoom": 1,
+            "pb": false
+          },
+          "espaco2": {
+            "src": "",
+            "foco": {
+              "x": 50,
+              "y": 20
+            },
+            "focoMobile": null,
+            "zoom": 1,
+            "pb": false
+          },
+          "og": {
+            "src": "",
+            "foco": {
+              "x": 50,
+              "y": 20
+            },
+            "focoMobile": null,
+            "zoom": 1,
+            "pb": false
+          }
+        },
+        "design": {
+          "destaque": null,
+          "escalaFonte": 1,
+          "respiros": 1,
+          "clima": "equilibrado",
+          "ordem": [
+            "para-quem",
+            "citacao",
+            "como-funciona",
+            "espaco",
+            "sobre",
+            "faq"
+          ],
+          "animacao": true,
+          "duracaoAnimacao": null,
+          "alturaFoto": "padrao",
+          "citacaoTamanho": 1,
+          "precoDestaque": true,
+          "precoFator": 1,
+          "livre": {
+            "papel": "",
+            "tinta": "",
+            "suave": "",
+            "linha": "",
+            "destaque": "",
+            "cartao": "",
+            "parTipografico": null,
+            "cantos": null,
+            "formaFoto": null,
+            "botaoFator": null,
+            "alcance": "site"
+          }
+        },
+        "aparelho": {
+          "mobile": {
+            "escalaFonte": null,
+            "respiros": null,
+            "alturaFoto": null
+          }
+        },
+        "publicacao": {
+          "tituloAba": "",
+          "descricao": "",
+          "endereco": "",
+          "adsId": "",
+          "adsRotulo": "",
+          "credito": true,
+          "creditoTexto": "Site criado por Sites para Psicólogos",
+          "mensagemWhats": "Olá! Vim pelo seu site e gostaria de saber mais sobre a psicoterapia.",
+          "botaoFlutuante": "WhatsApp",
+          "linhaOnline": "On-line para todo o Brasil"
+        },
+        "documentos": {
+          "material-explicativo": {
+            "situacao": "para-enviar",
+            "enviadoEm": "",
+            "assinadoEm": "",
+            "arquivo": null
+          },
+          "contrato": {
+            "situacao": "para-enviar",
+            "enviadoEm": "",
+            "assinadoEm": "",
+            "arquivo": null
+          },
+          "roteiro-entrega": {
+            "situacao": "para-enviar",
+            "enviadoEm": "",
+            "assinadoEm": "",
+            "arquivo": null
+          },
+          "ficha-campanha": {
+            "situacao": "para-enviar",
+            "enviadoEm": "",
+            "assinadoEm": "",
+            "arquivo": null
+          }
+        },
+        "midiaBanco": [],
+        "aprovacao": {
+          "status": "aguardando",
+          "codigo": ""
+        },
+        "saude": {
+          "dominioConectado": false,
+          "https": false,
+          "ultimaPublicacao": null
+        },
+        "criadoEm": "2026-12-25T19:21:23.379Z",
+        "atualizadoEm": "2026-12-25T19:21:23.379Z",
+        "demonstracao": "modelo"
+      },
+      "atualizadoEm": "2026-12-25T19:21:23.379Z"
     }
   }
 }
