@@ -98,6 +98,56 @@
       },
       "escolhas": null,
       "siteId": null
+    },
+    {
+      "id": "ped-my4wjtpc-817704",
+      "recebidoEm": "2026-12-26T20:59:06.913Z",
+      "situacao": "novo",
+      "respostas": {
+        "modelo": "5 — Orgânico e fluido",
+        "pacote": "Página + Google Ads — R$ 2.390",
+        "nome": "TESTE Ensaio — Camila Prado",
+        "crp": "02/77777",
+        "nome_profissional": "Camila Prado",
+        "whatsapp": "81 99988-7766",
+        "email": "contatojonasaraujo@gmail.com",
+        "foto": "",
+        "abordagem": "Psicoterapia com orientação psicanalítica",
+        "publicos_outro": "pais de adolescentes",
+        "modalidade": "Presencial e on-line",
+        "cidade": "Recife, Graças",
+        "duracao": "50 minutos",
+        "valor": "230",
+        "pacotes": "Pacote de 4 sessões por R$ 840, com pagamento no início do mês.",
+        "sobre": "Sou psicóloga formada pela Universidade Federal de Pernambuco, com formação em psicanálise e experiência em clínica com jovens e adultos. (Texto fictício do ensaio geral.)",
+        "sobre_atendimento": "Atendo jovens e adultos em sessões presenciais no bairro das Graças, no Recife, e também on-line. O trabalho começa com uma primeira conversa, sem compromisso. (Texto fictício do ensaio geral.)",
+        "dominio": "Não, preciso registrar",
+        "dominio_atual": "",
+        "dominio_opcao1": "camilaprado.com.br",
+        "dominio_opcao2": "camilapradopsi.com.br",
+        "dominio_opcao3": "",
+        "verba": "400",
+        "observacoes": "TESTE — Ensaio geral da primeira venda, 26/12/2026. Persona fictícia (Camila Prado); nenhum dado real. O e-mail do teste é o do próprio serviço, para a resposta automática não se perder nem cair em caixa de terceiros.",
+        "adicionais": "Ensaio fotográfico profissional — R$ 600",
+        "publicos": "adultos, jovens, pais de adolescentes",
+        "campanha_google_ads": "Sim, com o pacote Página + Google Ads",
+        "escolhas_na_previa": "Você é: Psicóloga · Destaque: Azul-marinho · Fundo: Fundo do Claro e acolhedor · Cantos: Retos · Foto: Circular · Tipografia: Quicksand",
+        "escolhas": {
+          "destaque": "#31456b",
+          "papel": "#fdf6ec",
+          "formaFoto": "circular",
+          "cantos": "reto",
+          "parTipografico": 3
+        }
+      },
+      "escolhas": {
+        "destaque": "#31456b",
+        "papel": "#fdf6ec",
+        "formaFoto": "circular",
+        "cantos": "reto",
+        "parTipografico": 3
+      },
+      "siteId": null
     }
   ]
 }
