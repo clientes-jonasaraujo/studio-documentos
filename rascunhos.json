@@ -1487,17 +1487,12 @@
           "ultimaPublicacao": null
         },
         "criadoEm": "2026-12-26T15:06:42.890Z",
-        "atualizadoEm": "2026-12-26T15:07:48.456Z",
+        "atualizadoEm": "2026-12-26T15:07:55.725Z",
         "formato": "livre",
         "secoesLivre": [
           {
             "respiro": 1,
             "blocos": [
-              {
-                "tipo": "botao",
-                "texto": "Fale comigo",
-                "href": ""
-              },
               {
                 "tipo": "conteiner",
                 "colunas": 2,
@@ -1511,12 +1506,17 @@
                     "tamanho": 1
                   }
                 ]
+              },
+              {
+                "tipo": "botao",
+                "texto": "Fale comigo",
+                "href": ""
               }
             ]
           }
         ]
       },
-      "atualizadoEm": "2026-12-26T15:07:48.456Z"
+      "atualizadoEm": "2026-12-26T15:07:55.725Z"
     }
   }
 }
