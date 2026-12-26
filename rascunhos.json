@@ -38,11 +38,6 @@
           "intro": "Atendimento para adultos que buscam um lugar de escuta, sem pressa e sem fórmulas prontas.",
           "cartoes": [
             {
-              "frase": "Nem tudo precisa ser resolvido hoje.",
-              "titulo": "Ansiedade e angústia",
-              "texto": "Crises de ansiedade, insônia, uma inquietação que não se explica. O trabalho busca escutar o que o sintoma está tentando dizer."
-            },
-            {
               "frase": "O que se repete quer ser escutado.",
               "titulo": "Repetições e impasses",
               "texto": "Relações que seguem o mesmo roteiro, escolhas que voltam ao mesmo ponto. Na análise, a repetição é uma mensagem — não um defeito."
@@ -51,6 +46,11 @@
               "frase": "Perder também é um trabalho.",
               "titulo": "Luto e mudanças",
               "texto": "Fins de relacionamento, perdas, mudanças de fase de vida. Travessias que pedem um espaço de elaboração."
+            },
+            {
+              "frase": "Nem tudo precisa ser resolvido hoje.",
+              "titulo": "Ansiedade e angústia",
+              "texto": "Crises de ansiedade, insônia, uma inquietação que não se explica. O trabalho busca escutar o que o sintoma está tentando dizer."
             }
           ],
           "disposicao": "grade"
@@ -250,9 +250,9 @@
           "ultimaPublicacao": null
         },
         "criadoEm": "2026-12-26T03:23:53.229Z",
-        "atualizadoEm": "2026-12-26T14:59:02.927Z"
+        "atualizadoEm": "2026-12-26T14:59:40.578Z"
       },
-      "atualizadoEm": "2026-12-26T14:59:02.927Z"
+      "atualizadoEm": "2026-12-26T14:59:40.578Z"
     },
     "raiza-cardoso": {
       "rascunho": {
