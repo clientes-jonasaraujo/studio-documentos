@@ -448,8 +448,8 @@
           "respiros": 1,
           "clima": "equilibrado",
           "ordem": [
-            "citacao",
             "para-quem",
+            "citacao",
             "como-funciona",
             "espaco",
             "sobre",
@@ -527,9 +527,9 @@
           "ultimaPublicacao": "2026-12-24T20:04:06-03:00"
         },
         "criadoEm": "2026-12-24T20:04:06-03:00",
-        "atualizadoEm": "2026-12-26T20:37:08.163Z"
+        "atualizadoEm": "2026-12-26T20:37:12.456Z"
       },
-      "atualizadoEm": "2026-12-26T20:37:08.163Z"
+      "atualizadoEm": "2026-12-26T20:37:12.456Z"
     },
     "modelo-demo-5": {
       "rascunho": {
