@@ -1487,7 +1487,7 @@
           "ultimaPublicacao": null
         },
         "criadoEm": "2026-12-26T15:06:42.890Z",
-        "atualizadoEm": "2026-12-26T15:07:45.670Z",
+        "atualizadoEm": "2026-12-26T15:07:48.456Z",
         "formato": "livre",
         "secoesLivre": [
           {
@@ -1508,7 +1508,7 @@
                   {
                     "tipo": "titulo",
                     "texto": "Ola\n",
-                    "tamanho": 0.85
+                    "tamanho": 1
                   }
                 ]
               }
@@ -1516,7 +1516,7 @@
           }
         ]
       },
-      "atualizadoEm": "2026-12-26T15:07:45.670Z"
+      "atualizadoEm": "2026-12-26T15:07:48.456Z"
     }
   }
 }
