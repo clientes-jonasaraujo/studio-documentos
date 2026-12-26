@@ -1,0 +1,734 @@
+{
+  "versao": 1,
+  "atualizadoEm": "2026-12-26T20:57:25.526Z",
+  "modelos": {
+    "1": {
+      "destaque": {
+        "ativa": true,
+        "opcoes": [
+          {
+            "valor": "#b4552d",
+            "rotulo": "Terracota"
+          },
+          {
+            "valor": "#c9a35f",
+            "rotulo": "Dourado"
+          },
+          {
+            "valor": "#7d9b76",
+            "rotulo": "Verde"
+          },
+          {
+            "valor": "#31456b",
+            "rotulo": "Azul-marinho"
+          },
+          {
+            "valor": "#0f766e",
+            "rotulo": "Petróleo"
+          },
+          {
+            "valor": "#0047ab",
+            "rotulo": "Cobalto"
+          },
+          {
+            "valor": "#111111",
+            "rotulo": "Preto"
+          },
+          {
+            "valor": "#3a3f45",
+            "rotulo": "Grafite"
+          }
+        ]
+      },
+      "papel": {
+        "ativa": true,
+        "opcoes": [
+          {
+            "valor": "#faf7f2",
+            "rotulo": "Fundo do Editorial"
+          },
+          {
+            "valor": "#101012",
+            "rotulo": "Fundo do Escuro e contido"
+          },
+          {
+            "valor": "#fdf6ec",
+            "rotulo": "Fundo do Claro e acolhedor"
+          },
+          {
+            "valor": "#f7f5f0",
+            "rotulo": "Fundo do Clássico e sóbrio"
+          },
+          {
+            "valor": "#f6f1e7",
+            "rotulo": "Fundo do Orgânico e fluido"
+          },
+          {
+            "valor": "#f7f6f2",
+            "rotulo": "Fundo do Urbano e direto"
+          },
+          {
+            "valor": "#ffffff",
+            "rotulo": "Fundo do Essencial"
+          },
+          {
+            "valor": "#f5f5f5",
+            "rotulo": "Fundo do Neutro"
+          }
+        ]
+      },
+      "formaFoto": {
+        "ativa": true
+      },
+      "cantos": {
+        "ativa": true
+      },
+      "botao": {
+        "ativa": true
+      },
+      "tipografia": {
+        "ativa": true
+      },
+      "publicos": {
+        "modo": "ambos"
+      }
+    },
+    "2": {
+      "destaque": {
+        "ativa": true,
+        "opcoes": [
+          {
+            "valor": "#b4552d",
+            "rotulo": "Terracota"
+          },
+          {
+            "valor": "#c9a35f",
+            "rotulo": "Dourado"
+          },
+          {
+            "valor": "#7d9b76",
+            "rotulo": "Verde"
+          },
+          {
+            "valor": "#31456b",
+            "rotulo": "Azul-marinho"
+          },
+          {
+            "valor": "#0f766e",
+            "rotulo": "Petróleo"
+          },
+          {
+            "valor": "#0047ab",
+            "rotulo": "Cobalto"
+          },
+          {
+            "valor": "#111111",
+            "rotulo": "Preto"
+          },
+          {
+            "valor": "#3a3f45",
+            "rotulo": "Grafite"
+          }
+        ]
+      },
+      "papel": {
+        "ativa": true,
+        "opcoes": [
+          {
+            "valor": "#faf7f2",
+            "rotulo": "Fundo do Editorial"
+          },
+          {
+            "valor": "#101012",
+            "rotulo": "Fundo do Escuro e contido"
+          },
+          {
+            "valor": "#fdf6ec",
+            "rotulo": "Fundo do Claro e acolhedor"
+          },
+          {
+            "valor": "#f7f5f0",
+            "rotulo": "Fundo do Clássico e sóbrio"
+          },
+          {
+            "valor": "#f6f1e7",
+            "rotulo": "Fundo do Orgânico e fluido"
+          },
+          {
+            "valor": "#f7f6f2",
+            "rotulo": "Fundo do Urbano e direto"
+          },
+          {
+            "valor": "#ffffff",
+            "rotulo": "Fundo do Essencial"
+          },
+          {
+            "valor": "#f5f5f5",
+            "rotulo": "Fundo do Neutro"
+          }
+        ]
+      },
+      "formaFoto": {
+        "ativa": true
+      },
+      "cantos": {
+        "ativa": true
+      },
+      "botao": {
+        "ativa": true
+      },
+      "tipografia": {
+        "ativa": true
+      },
+      "publicos": {
+        "modo": "ambos"
+      }
+    },
+    "3": {
+      "destaque": {
+        "ativa": true,
+        "opcoes": [
+          {
+            "valor": "#b4552d",
+            "rotulo": "Terracota"
+          },
+          {
+            "valor": "#c9a35f",
+            "rotulo": "Dourado"
+          },
+          {
+            "valor": "#7d9b76",
+            "rotulo": "Verde"
+          },
+          {
+            "valor": "#31456b",
+            "rotulo": "Azul-marinho"
+          },
+          {
+            "valor": "#0f766e",
+            "rotulo": "Petróleo"
+          },
+          {
+            "valor": "#0047ab",
+            "rotulo": "Cobalto"
+          },
+          {
+            "valor": "#111111",
+            "rotulo": "Preto"
+          },
+          {
+            "valor": "#3a3f45",
+            "rotulo": "Grafite"
+          }
+        ]
+      },
+      "papel": {
+        "ativa": true,
+        "opcoes": [
+          {
+            "valor": "#faf7f2",
+            "rotulo": "Fundo do Editorial"
+          },
+          {
+            "valor": "#101012",
+            "rotulo": "Fundo do Escuro e contido"
+          },
+          {
+            "valor": "#fdf6ec",
+            "rotulo": "Fundo do Claro e acolhedor"
+          },
+          {
+            "valor": "#f7f5f0",
+            "rotulo": "Fundo do Clássico e sóbrio"
+          },
+          {
+            "valor": "#f6f1e7",
+            "rotulo": "Fundo do Orgânico e fluido"
+          },
+          {
+            "valor": "#f7f6f2",
+            "rotulo": "Fundo do Urbano e direto"
+          },
+          {
+            "valor": "#ffffff",
+            "rotulo": "Fundo do Essencial"
+          },
+          {
+            "valor": "#f5f5f5",
+            "rotulo": "Fundo do Neutro"
+          }
+        ]
+      },
+      "formaFoto": {
+        "ativa": true
+      },
+      "cantos": {
+        "ativa": true
+      },
+      "botao": {
+        "ativa": true
+      },
+      "tipografia": {
+        "ativa": true
+      },
+      "publicos": {
+        "modo": "ambos"
+      }
+    },
+    "4": {
+      "destaque": {
+        "ativa": true,
+        "opcoes": [
+          {
+            "valor": "#b4552d",
+            "rotulo": "Terracota"
+          },
+          {
+            "valor": "#c9a35f",
+            "rotulo": "Dourado"
+          },
+          {
+            "valor": "#7d9b76",
+            "rotulo": "Verde"
+          },
+          {
+            "valor": "#31456b",
+            "rotulo": "Azul-marinho"
+          },
+          {
+            "valor": "#0f766e",
+            "rotulo": "Petróleo"
+          },
+          {
+            "valor": "#0047ab",
+            "rotulo": "Cobalto"
+          },
+          {
+            "valor": "#111111",
+            "rotulo": "Preto"
+          },
+          {
+            "valor": "#3a3f45",
+            "rotulo": "Grafite"
+          }
+        ]
+      },
+      "papel": {
+        "ativa": true,
+        "opcoes": [
+          {
+            "valor": "#faf7f2",
+            "rotulo": "Fundo do Editorial"
+          },
+          {
+            "valor": "#101012",
+            "rotulo": "Fundo do Escuro e contido"
+          },
+          {
+            "valor": "#fdf6ec",
+            "rotulo": "Fundo do Claro e acolhedor"
+          },
+          {
+            "valor": "#f7f5f0",
+            "rotulo": "Fundo do Clássico e sóbrio"
+          },
+          {
+            "valor": "#f6f1e7",
+            "rotulo": "Fundo do Orgânico e fluido"
+          },
+          {
+            "valor": "#f7f6f2",
+            "rotulo": "Fundo do Urbano e direto"
+          },
+          {
+            "valor": "#ffffff",
+            "rotulo": "Fundo do Essencial"
+          },
+          {
+            "valor": "#f5f5f5",
+            "rotulo": "Fundo do Neutro"
+          }
+        ]
+      },
+      "formaFoto": {
+        "ativa": true
+      },
+      "cantos": {
+        "ativa": true
+      },
+      "botao": {
+        "ativa": true
+      },
+      "tipografia": {
+        "ativa": true
+      },
+      "publicos": {
+        "modo": "ambos"
+      }
+    },
+    "5": {
+      "destaque": {
+        "ativa": true,
+        "opcoes": [
+          {
+            "valor": "#b4552d",
+            "rotulo": "Terracota"
+          },
+          {
+            "valor": "#c9a35f",
+            "rotulo": "Dourado"
+          },
+          {
+            "valor": "#7d9b76",
+            "rotulo": "Verde"
+          },
+          {
+            "valor": "#31456b",
+            "rotulo": "Azul-marinho"
+          },
+          {
+            "valor": "#0f766e",
+            "rotulo": "Petróleo"
+          },
+          {
+            "valor": "#0047ab",
+            "rotulo": "Cobalto"
+          },
+          {
+            "valor": "#111111",
+            "rotulo": "Preto"
+          },
+          {
+            "valor": "#3a3f45",
+            "rotulo": "Grafite"
+          }
+        ]
+      },
+      "papel": {
+        "ativa": true,
+        "opcoes": [
+          {
+            "valor": "#faf7f2",
+            "rotulo": "Fundo do Editorial"
+          },
+          {
+            "valor": "#101012",
+            "rotulo": "Fundo do Escuro e contido"
+          },
+          {
+            "valor": "#fdf6ec",
+            "rotulo": "Fundo do Claro e acolhedor"
+          },
+          {
+            "valor": "#f7f5f0",
+            "rotulo": "Fundo do Clássico e sóbrio"
+          },
+          {
+            "valor": "#f6f1e7",
+            "rotulo": "Fundo do Orgânico e fluido"
+          },
+          {
+            "valor": "#f7f6f2",
+            "rotulo": "Fundo do Urbano e direto"
+          },
+          {
+            "valor": "#ffffff",
+            "rotulo": "Fundo do Essencial"
+          },
+          {
+            "valor": "#f5f5f5",
+            "rotulo": "Fundo do Neutro"
+          }
+        ]
+      },
+      "formaFoto": {
+        "ativa": true
+      },
+      "cantos": {
+        "ativa": true
+      },
+      "botao": {
+        "ativa": true
+      },
+      "tipografia": {
+        "ativa": true
+      },
+      "publicos": {
+        "modo": "ambos"
+      }
+    },
+    "6": {
+      "destaque": {
+        "ativa": true,
+        "opcoes": [
+          {
+            "valor": "#b4552d",
+            "rotulo": "Terracota"
+          },
+          {
+            "valor": "#c9a35f",
+            "rotulo": "Dourado"
+          },
+          {
+            "valor": "#7d9b76",
+            "rotulo": "Verde"
+          },
+          {
+            "valor": "#31456b",
+            "rotulo": "Azul-marinho"
+          },
+          {
+            "valor": "#0f766e",
+            "rotulo": "Petróleo"
+          },
+          {
+            "valor": "#0047ab",
+            "rotulo": "Cobalto"
+          },
+          {
+            "valor": "#111111",
+            "rotulo": "Preto"
+          },
+          {
+            "valor": "#3a3f45",
+            "rotulo": "Grafite"
+          }
+        ]
+      },
+      "papel": {
+        "ativa": true,
+        "opcoes": [
+          {
+            "valor": "#faf7f2",
+            "rotulo": "Fundo do Editorial"
+          },
+          {
+            "valor": "#101012",
+            "rotulo": "Fundo do Escuro e contido"
+          },
+          {
+            "valor": "#fdf6ec",
+            "rotulo": "Fundo do Claro e acolhedor"
+          },
+          {
+            "valor": "#f7f5f0",
+            "rotulo": "Fundo do Clássico e sóbrio"
+          },
+          {
+            "valor": "#f6f1e7",
+            "rotulo": "Fundo do Orgânico e fluido"
+          },
+          {
+            "valor": "#f7f6f2",
+            "rotulo": "Fundo do Urbano e direto"
+          },
+          {
+            "valor": "#ffffff",
+            "rotulo": "Fundo do Essencial"
+          },
+          {
+            "valor": "#f5f5f5",
+            "rotulo": "Fundo do Neutro"
+          }
+        ]
+      },
+      "formaFoto": {
+        "ativa": true
+      },
+      "cantos": {
+        "ativa": true
+      },
+      "botao": {
+        "ativa": true
+      },
+      "tipografia": {
+        "ativa": true
+      },
+      "publicos": {
+        "modo": "ambos"
+      }
+    },
+    "7": {
+      "destaque": {
+        "ativa": true,
+        "opcoes": [
+          {
+            "valor": "#b4552d",
+            "rotulo": "Terracota"
+          },
+          {
+            "valor": "#c9a35f",
+            "rotulo": "Dourado"
+          },
+          {
+            "valor": "#7d9b76",
+            "rotulo": "Verde"
+          },
+          {
+            "valor": "#31456b",
+            "rotulo": "Azul-marinho"
+          },
+          {
+            "valor": "#0f766e",
+            "rotulo": "Petróleo"
+          },
+          {
+            "valor": "#0047ab",
+            "rotulo": "Cobalto"
+          },
+          {
+            "valor": "#111111",
+            "rotulo": "Preto"
+          },
+          {
+            "valor": "#3a3f45",
+            "rotulo": "Grafite"
+          }
+        ]
+      },
+      "papel": {
+        "ativa": true,
+        "opcoes": [
+          {
+            "valor": "#faf7f2",
+            "rotulo": "Fundo do Editorial"
+          },
+          {
+            "valor": "#101012",
+            "rotulo": "Fundo do Escuro e contido"
+          },
+          {
+            "valor": "#fdf6ec",
+            "rotulo": "Fundo do Claro e acolhedor"
+          },
+          {
+            "valor": "#f7f5f0",
+            "rotulo": "Fundo do Clássico e sóbrio"
+          },
+          {
+            "valor": "#f6f1e7",
+            "rotulo": "Fundo do Orgânico e fluido"
+          },
+          {
+            "valor": "#f7f6f2",
+            "rotulo": "Fundo do Urbano e direto"
+          },
+          {
+            "valor": "#ffffff",
+            "rotulo": "Fundo do Essencial"
+          },
+          {
+            "valor": "#f5f5f5",
+            "rotulo": "Fundo do Neutro"
+          }
+        ]
+      },
+      "formaFoto": {
+        "ativa": true
+      },
+      "cantos": {
+        "ativa": true
+      },
+      "botao": {
+        "ativa": true
+      },
+      "tipografia": {
+        "ativa": true
+      },
+      "publicos": {
+        "modo": "ambos"
+      }
+    },
+    "8": {
+      "destaque": {
+        "ativa": true,
+        "opcoes": [
+          {
+            "valor": "#b4552d",
+            "rotulo": "Terracota"
+          },
+          {
+            "valor": "#c9a35f",
+            "rotulo": "Dourado"
+          },
+          {
+            "valor": "#7d9b76",
+            "rotulo": "Verde"
+          },
+          {
+            "valor": "#31456b",
+            "rotulo": "Azul-marinho"
+          },
+          {
+            "valor": "#0f766e",
+            "rotulo": "Petróleo"
+          },
+          {
+            "valor": "#0047ab",
+            "rotulo": "Cobalto"
+          },
+          {
+            "valor": "#111111",
+            "rotulo": "Preto"
+          },
+          {
+            "valor": "#3a3f45",
+            "rotulo": "Grafite"
+          }
+        ]
+      },
+      "papel": {
+        "ativa": true,
+        "opcoes": [
+          {
+            "valor": "#faf7f2",
+            "rotulo": "Fundo do Editorial"
+          },
+          {
+            "valor": "#101012",
+            "rotulo": "Fundo do Escuro e contido"
+          },
+          {
+            "valor": "#fdf6ec",
+            "rotulo": "Fundo do Claro e acolhedor"
+          },
+          {
+            "valor": "#f7f5f0",
+            "rotulo": "Fundo do Clássico e sóbrio"
+          },
+          {
+            "valor": "#f6f1e7",
+            "rotulo": "Fundo do Orgânico e fluido"
+          },
+          {
+            "valor": "#f7f6f2",
+            "rotulo": "Fundo do Urbano e direto"
+          },
+          {
+            "valor": "#ffffff",
+            "rotulo": "Fundo do Essencial"
+          },
+          {
+            "valor": "#f5f5f5",
+            "rotulo": "Fundo do Neutro"
+          }
+        ]
+      },
+      "formaFoto": {
+        "ativa": true
+      },
+      "cantos": {
+        "ativa": true
+      },
+      "botao": {
+        "ativa": true
+      },
+      "tipografia": {
+        "ativa": true
+      },
+      "publicos": {
+        "modo": "ambos"
+      }
+    }
+  }
+}
