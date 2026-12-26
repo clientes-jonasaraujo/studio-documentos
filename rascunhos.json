@@ -164,7 +164,7 @@
         "design": {
           "destaque": null,
           "escalaFonte": 1,
-          "respiros": 1,
+          "respiros": 0,
           "clima": "equilibrado",
           "ordem": [
             "citacao",
@@ -250,9 +250,9 @@
           "ultimaPublicacao": null
         },
         "criadoEm": "2026-12-26T03:23:53.229Z",
-        "atualizadoEm": "2026-12-26T14:57:42.846Z"
+        "atualizadoEm": "2026-12-26T14:58:09.801Z"
       },
-      "atualizadoEm": "2026-12-26T14:57:42.846Z"
+      "atualizadoEm": "2026-12-26T14:58:09.801Z"
     },
     "raiza-cardoso": {
       "rascunho": {
