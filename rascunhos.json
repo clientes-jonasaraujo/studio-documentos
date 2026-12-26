@@ -213,6 +213,33 @@
           "botaoFlutuante": "WhatsApp",
           "linhaOnline": "On-line para todo o Brasil"
         },
+        "documentos": {
+          "material-explicativo": {
+            "situacao": "para-enviar",
+            "enviadoEm": "",
+            "assinadoEm": "",
+            "arquivo": null
+          },
+          "contrato": {
+            "situacao": "para-enviar",
+            "enviadoEm": "",
+            "assinadoEm": "",
+            "arquivo": null
+          },
+          "roteiro-entrega": {
+            "situacao": "para-enviar",
+            "enviadoEm": "",
+            "assinadoEm": "",
+            "arquivo": null
+          },
+          "ficha-campanha": {
+            "situacao": "para-enviar",
+            "enviadoEm": "",
+            "assinadoEm": "",
+            "arquivo": null
+          }
+        },
+        "midiaBanco": [],
         "aprovacao": {
           "status": "aguardando",
           "codigo": "beatrizlemos"
@@ -222,10 +249,10 @@
           "https": false,
           "ultimaPublicacao": null
         },
-        "criadoEm": "2026-12-25T17:22:04.136Z",
-        "atualizadoEm": "2026-12-25T17:22:04.136Z"
+        "criadoEm": "2026-12-26T03:19:00.653Z",
+        "atualizadoEm": "2026-12-26T03:19:00.653Z"
       },
-      "atualizadoEm": "2026-12-25T17:22:04.136Z"
+      "atualizadoEm": "2026-12-26T03:19:00.653Z"
     },
     "raiza-cardoso": {
       "rascunho": {
