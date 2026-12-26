@@ -189,7 +189,7 @@
             "cartao": "",
             "parTipografico": null,
             "cantos": "reto",
-            "formaFoto": null,
+            "formaFoto": "arco",
             "botaoFator": 0.9,
             "alcance": "site"
           }
@@ -250,9 +250,9 @@
           "ultimaPublicacao": null
         },
         "criadoEm": "2026-12-26T03:23:53.229Z",
-        "atualizadoEm": "2026-12-26T15:02:23.900Z"
+        "atualizadoEm": "2026-12-26T15:02:31.173Z"
       },
-      "atualizadoEm": "2026-12-26T15:02:23.900Z"
+      "atualizadoEm": "2026-12-26T15:02:31.173Z"
     },
     "raiza-cardoso": {
       "rascunho": {
