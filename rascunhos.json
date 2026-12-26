@@ -1487,7 +1487,7 @@
           "ultimaPublicacao": null
         },
         "criadoEm": "2026-12-26T15:06:42.890Z",
-        "atualizadoEm": "2026-12-26T15:07:10.354Z",
+        "atualizadoEm": "2026-12-26T15:07:24.216Z",
         "formato": "livre",
         "secoesLivre": [
           {
@@ -1504,13 +1504,19 @@
                 "direcao": "horizontal",
                 "lacuna": 16,
                 "empilhaMobile": true,
-                "blocos": []
+                "blocos": [
+                  {
+                    "tipo": "titulo",
+                    "texto": "Ola\n",
+                    "tamanho": 1
+                  }
+                ]
               }
             ]
           }
         ]
       },
-      "atualizadoEm": "2026-12-26T15:07:10.354Z"
+      "atualizadoEm": "2026-12-26T15:07:24.216Z"
     }
   }
 }
