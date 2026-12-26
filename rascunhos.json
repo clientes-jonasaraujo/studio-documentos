@@ -1487,16 +1487,16 @@
           "ultimaPublicacao": null
         },
         "criadoEm": "2026-12-26T15:06:42.890Z",
-        "atualizadoEm": "2026-12-26T15:08:31.118Z",
+        "atualizadoEm": "2026-12-26T15:08:47.385Z",
         "formato": "livre",
         "secoesLivre": [
           {
-            "respiro": 1,
+            "respiro": 0,
             "blocos": []
           }
         ]
       },
-      "atualizadoEm": "2026-12-26T15:08:31.118Z"
+      "atualizadoEm": "2026-12-26T15:08:47.385Z"
     }
   }
 }
