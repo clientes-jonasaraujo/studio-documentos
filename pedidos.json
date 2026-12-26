@@ -1,10 +1,11 @@
 {
   "versao": 1,
+  "atualizadoEm": "2026-12-26T18:01:27.500Z",
   "pedidos": [
     {
       "id": "ped-my3mpht0-5f2422",
       "recebidoEm": "2026-12-25T23:35:49.092Z",
-      "situacao": "novo",
+      "situacao": "arquivado",
       "respostas": {
         "nome": "TESTE Tilda — diagnóstico da chave"
       },
@@ -14,7 +15,7 @@
     {
       "id": "ped-my3pembm-e3c98d",
       "recebidoEm": "2026-12-26T00:51:20.578Z",
-      "situacao": "novo",
+      "situacao": "arquivado",
       "respostas": {
         "modelo": "5 — Orgânico e fluido",
         "pacote": "Só a página — R$ 1.490",
