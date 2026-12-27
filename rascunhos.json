@@ -331,7 +331,7 @@
             "src": "https://raizacardoso.com.br/fotos/raiza-consultorio.jpg",
             "foco": {
               "x": 50,
-              "y": 33.333333333333336
+              "y": 20
             },
             "focoMobile": null,
             "zoom": 1,
@@ -536,9 +536,9 @@
           "ultimaPublicacao": "2026-12-24T20:04:06-03:00"
         },
         "criadoEm": "2026-12-24T20:04:06-03:00",
-        "atualizadoEm": "2026-12-27T06:49:10.472Z"
+        "atualizadoEm": "2026-12-27T16:46:37.058Z"
       },
-      "atualizadoEm": "2026-12-27T06:49:10.472Z"
+      "atualizadoEm": "2026-12-27T16:46:37.058Z"
     },
     "modelo-demo-5": {
       "rascunho": {
@@ -1753,7 +1753,7 @@
   },
   "organizacao": {
     "versao": 1,
-    "atualizadoEm": "2026-12-27T06:46:13.655Z",
+    "atualizadoEm": "2026-12-27T16:46:37.052Z",
     "secoes": {
       "clientes": "Sites de cliente",
       "pedidos": "Pedidos",
