@@ -1,6 +1,6 @@
 {
   "versao": 1,
-  "atualizadoEm": "2026-12-26T18:01:27.500Z",
+  "atualizadoEm": "2026-12-28T08:51:37.089Z",
   "pedidos": [
     {
       "id": "ped-my3mpht0-5f2422",
@@ -65,7 +65,7 @@
     {
       "id": "ped-my4q5fda-685a9c",
       "recebidoEm": "2026-12-26T17:59:57.454Z",
-      "situacao": "novo",
+      "situacao": "arquivado",
       "respostas": {
         "modelo": "8 — Neutro",
         "pacote": "Só a página — R$ 1.490",
@@ -102,7 +102,7 @@
     {
       "id": "ped-my4wjtpc-817704",
       "recebidoEm": "2026-12-26T20:59:06.913Z",
-      "situacao": "novo",
+      "situacao": "arquivado",
       "respostas": {
         "modelo": "5 — Orgânico e fluido",
         "pacote": "Página + Google Ads — R$ 2.390",
