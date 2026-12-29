@@ -22,7 +22,7 @@
         },
         "abertura": {
           "rotulo": "Psicoterapia em Recife · On-line e presencial",
-          "titulo": "Um espaço para cuidar de você.",
+          "titulo": "Um espaço para cuidar de você, no seu tempo.",
           "abordagem": "Psicoterapia com orientação psicanalítica.",
           "publicos": [
             "adultos"
@@ -164,7 +164,7 @@
         "design": {
           "destaque": null,
           "escalaFonte": 1,
-          "respiros": 0,
+          "respiros": 1,
           "clima": "equilibrado",
           "ordem": [
             "para-quem",
@@ -188,9 +188,9 @@
             "destaque": "",
             "cartao": "",
             "parTipografico": null,
-            "cantos": "reto",
-            "formaFoto": "arco",
-            "botaoFator": 0.9,
+            "cantos": null,
+            "formaFoto": null,
+            "botaoFator": null,
             "alcance": "site"
           }
         },
@@ -218,25 +218,29 @@
             "situacao": "para-enviar",
             "enviadoEm": "",
             "assinadoEm": "",
-            "arquivo": null
+            "arquivo": null,
+            "historicoEnvios": []
           },
           "contrato": {
             "situacao": "para-enviar",
             "enviadoEm": "",
             "assinadoEm": "",
-            "arquivo": null
+            "arquivo": null,
+            "historicoEnvios": []
           },
           "roteiro-entrega": {
             "situacao": "para-enviar",
             "enviadoEm": "",
             "assinadoEm": "",
-            "arquivo": null
+            "arquivo": null,
+            "historicoEnvios": []
           },
           "ficha-campanha": {
             "situacao": "para-enviar",
             "enviadoEm": "",
             "assinadoEm": "",
-            "arquivo": null
+            "arquivo": null,
+            "historicoEnvios": []
           }
         },
         "midiaBanco": [],
@@ -249,10 +253,10 @@
           "https": false,
           "ultimaPublicacao": null
         },
-        "criadoEm": "2026-12-26T03:23:53.229Z",
-        "atualizadoEm": "2026-12-26T15:02:31.173Z"
+        "criadoEm": "2026-12-29T17:37:14.141Z",
+        "atualizadoEm": "2026-12-29T17:37:14.141Z"
       },
-      "atualizadoEm": "2026-12-26T15:02:31.173Z"
+      "atualizadoEm": "2026-12-29T17:37:14.141Z"
     },
     "raiza-cardoso": {
       "rascunho": {
@@ -2001,7 +2005,7 @@
   },
   "organizacao": {
     "versao": 1,
-    "atualizadoEm": "2026-12-27T16:46:37.052Z",
+    "atualizadoEm": "2026-12-29T17:37:14.138Z",
     "secoes": {
       "clientes": "Sites de cliente",
       "pedidos": "Pedidos",
