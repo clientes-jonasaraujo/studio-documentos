@@ -470,7 +470,7 @@
           ],
           "animacao": true,
           "duracaoAnimacao": null,
-          "alturaFoto": "baixa",
+          "alturaFoto": "alta",
           "citacaoTamanho": 1,
           "precoDestaque": true,
           "precoFator": 1,
@@ -540,9 +540,9 @@
           "ultimaPublicacao": "2026-12-24T20:04:06-03:00"
         },
         "criadoEm": "2026-12-24T20:04:06-03:00",
-        "atualizadoEm": "2026-12-30T16:30:50.531Z"
+        "atualizadoEm": "2026-12-30T16:31:03.269Z"
       },
-      "atualizadoEm": "2026-12-30T16:30:50.531Z"
+      "atualizadoEm": "2026-12-30T16:31:03.269Z"
     },
     "modelo-demo-5": {
       "rascunho": {
