@@ -932,7 +932,7 @@
         "design": {
           "destaque": null,
           "escalaFonte": 0,
-          "respiros": 1,
+          "respiros": 0,
           "clima": "equilibrado",
           "ordem": [
             "para-quem",
@@ -1022,10 +1022,10 @@
           "ultimaPublicacao": null
         },
         "criadoEm": "2026-12-30T16:01:51.407Z",
-        "atualizadoEm": "2026-12-30T16:02:24.981Z",
+        "atualizadoEm": "2026-12-30T16:02:27.754Z",
         "demonstracao": "modelo"
       },
-      "atualizadoEm": "2026-12-30T16:02:24.981Z"
+      "atualizadoEm": "2026-12-30T16:02:27.754Z"
     },
     "site-my3klsg5": {
       "rascunho": {
