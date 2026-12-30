@@ -986,25 +986,29 @@
             "situacao": "para-enviar",
             "enviadoEm": "",
             "assinadoEm": "",
-            "arquivo": null
+            "arquivo": null,
+            "historicoEnvios": []
           },
           "contrato": {
             "situacao": "para-enviar",
             "enviadoEm": "",
             "assinadoEm": "",
-            "arquivo": null
+            "arquivo": null,
+            "historicoEnvios": []
           },
           "roteiro-entrega": {
             "situacao": "para-enviar",
             "enviadoEm": "",
             "assinadoEm": "",
-            "arquivo": null
+            "arquivo": null,
+            "historicoEnvios": []
           },
           "ficha-campanha": {
             "situacao": "para-enviar",
             "enviadoEm": "",
             "assinadoEm": "",
-            "arquivo": null
+            "arquivo": null,
+            "historicoEnvios": []
           }
         },
         "midiaBanco": [],
@@ -1017,11 +1021,11 @@
           "https": false,
           "ultimaPublicacao": null
         },
-        "criadoEm": "2026-12-27T06:50:30.887Z",
-        "atualizadoEm": "2026-12-27T06:50:30.887Z",
+        "criadoEm": "2026-12-30T16:01:51.407Z",
+        "atualizadoEm": "2026-12-30T16:01:51.407Z",
         "demonstracao": "modelo"
       },
-      "atualizadoEm": "2026-12-27T06:50:30.887Z"
+      "atualizadoEm": "2026-12-30T16:01:51.407Z"
     },
     "site-my3klsg5": {
       "rascunho": {
