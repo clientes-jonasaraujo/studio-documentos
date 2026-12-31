@@ -470,7 +470,7 @@
           ],
           "animacao": true,
           "duracaoAnimacao": null,
-          "alturaFoto": "alta",
+          "alturaFoto": "padrao",
           "citacaoTamanho": 1,
           "precoDestaque": true,
           "precoFator": 1,
@@ -537,15 +537,15 @@
         "saude": {
           "dominioConectado": true,
           "https": true,
-          "ultimaPublicacao": "2026-12-30T16:31:55.741Z"
+          "ultimaPublicacao": "2026-12-24T20:04:06-03:00"
         },
         "criadoEm": "2026-12-24T20:04:06-03:00",
-        "atualizadoEm": "2026-12-30T22:39:42.817Z",
+        "atualizadoEm": "2026-12-31T19:37:43.941Z",
         "criadoOriginalEm": "2026-12-19",
         "criadoOriginalSignificado": "existência pública",
         "criadoOriginalFonte": "Auditoria datada de 19/12/2026 — a versão no Wix Studio já estava no ar"
       },
-      "atualizadoEm": "2026-12-30T22:39:42.817Z"
+      "atualizadoEm": "2026-12-31T19:37:43.941Z"
     },
     "modelo-demo-5": {
       "rascunho": {
