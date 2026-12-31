@@ -1,6 +1,6 @@
 {
   "versao": 1,
-  "atualizadoEm": "2026-12-28T08:51:37.089Z",
+  "atualizadoEm": "2026-12-31T19:38:06.202Z",
   "pedidos": [
     {
       "id": "ped-my3mpht0-5f2422",
@@ -60,7 +60,10 @@
         "cantos": "reto",
         "parTipografico": 5
       },
-      "siteId": null
+      "siteId": null,
+      "lixeira": true,
+      "lixeiraEm": "2026-12-31T19:38:05.470Z",
+      "lixeiraOrigem": "arquivado"
     },
     {
       "id": "ped-my4q5fda-685a9c",
@@ -97,7 +100,10 @@
         "escolhas_na_previa": "Você é: Psicólogo · Destaque: Dourado · Fundo: Fundo do Claro e acolhedor · Cantos: Retos · Foto: Arco · Tipografia: Playfair Display"
       },
       "escolhas": null,
-      "siteId": null
+      "siteId": null,
+      "lixeira": true,
+      "lixeiraEm": "2026-12-31T19:38:04.103Z",
+      "lixeiraOrigem": "arquivado"
     },
     {
       "id": "ped-my4wjtpc-817704",
@@ -147,7 +153,11 @@
         "cantos": "reto",
         "parTipografico": 3
       },
-      "siteId": null
+      "siteId": null,
+      "lixeira": true,
+      "lixeiraEm": "2026-12-31T19:38:02.603Z",
+      "lixeiraOrigem": "arquivado"
     }
-  ]
+  ],
+  "apagados": []
 }
